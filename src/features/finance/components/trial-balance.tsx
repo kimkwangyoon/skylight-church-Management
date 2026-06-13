@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import { getTrialBalance } from '../actions/finance-actions';
+import { getTrialBalance } from '../actions/finance-ledger-actions';
 
 export default function TrialBalance() {
   const currentYearStr = new Date().getFullYear().toString();

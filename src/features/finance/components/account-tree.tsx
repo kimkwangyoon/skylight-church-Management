@@ -2,7 +2,7 @@
 
 import React from 'react';
 import { useQuery } from '@tanstack/react-query';
-import { getAccounts } from '../actions/finance-actions';
+import { getAccounts } from '../actions/finance-ledger-actions';
 import { FinanceAccount } from '../types';
 
 export default function AccountTree() {

@@ -2,7 +2,7 @@
 
 import React, { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
-import { getGeneralLedger } from '../actions/finance-actions';
+import { getGeneralLedger } from '../actions/finance-ledger-actions';
 import { TransactionWithItems } from '../types';
 
 export default function LedgerTable() {

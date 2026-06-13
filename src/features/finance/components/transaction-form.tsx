@@ -5,7 +5,7 @@ import { useForm, useFieldArray } from 'react-hook-form';
 import { zodResolver } from '@hookform/resolvers/zod';
 import { transactionFormSchema, TransactionFormValues } from '../schemas/finance-schema';
 import { useQuery } from '@tanstack/react-query';
-import { getAccounts } from '../actions/finance-actions';
+import { getAccounts } from '../actions/finance-ledger-actions';
 
 interface TransactionFormProps {
   onSubmit: (values: TransactionFormValues) => Promise<{ success: boolean; error?: string }>;

@@ -6,7 +6,7 @@ import AccountTree from '@/features/finance/components/account-tree';
 import LedgerTable from '@/features/finance/components/ledger-table';
 import TransactionForm from '@/features/finance/components/transaction-form';
 import TrialBalance from '@/features/finance/components/trial-balance';
-import { getTrialBalance, createTransaction } from '@/features/finance/actions/finance-actions';
+import { getTrialBalance, createTransaction } from '@/features/finance/actions/finance-ledger-actions';
 import { TransactionFormValues } from '@/features/finance/schemas/finance-schema';
 
 type TabType = 'trial-balance' | 'record-transaction' | 'ledger' | 'account-tree';

@@ -1,7 +1,7 @@
 'use server';
 
 import { createClient } from '@/lib/supabase/server';
-import { getBudgetVSActual } from '@/features/finance/actions/finance-actions';
+import { getBudgetVSActual } from '@/features/finance/actions/finance-ledger-actions';
 
 interface ReceiptOfferingsSummary {
   account_name: string;

@@ -3,7 +3,7 @@
 import React, { useState } from 'react';
 import { useQuery } from '@tanstack/react-query';
 import { getWeeklyBulletinReport } from '../actions/report-actions';
-import { getBudgetVSActual } from '@/features/finance/actions/finance-actions';
+import { getBudgetVSActual } from '@/features/finance/actions/finance-ledger-actions';
 
 export default function FinancialReports() {
   const [bulletinDate, setBulletinDate] = useState(new Date().toISOString().substring(0, 10));
